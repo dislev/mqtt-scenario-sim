@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^5.0.0",
     "mqtt": "^5.15.1",
     "protobufjs": "^8.3.0"
   },
